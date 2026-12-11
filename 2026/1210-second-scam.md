@@ -14,16 +14,16 @@ Cofacts 工作小組（Cofacts WG）於 2026/12/10 收到來信，要求下架 h
 
 |發佈時間|內容|
 |---|---|
-|2025/9/9 17:54:53|[](https://cofacts.tw/article/1nhdrh8j43v7m)|
-|2025/9/9 17:54:39|[](https://cofacts.tw/article/1nnwnnkw1p64z)|
-|2025/9/9 17:54:18|[](https://cofacts.tw/article/3k21do6sqezkz)|
-|2025/9/9 17:53:59|[](https://cofacts.tw/article/a5la4yy4r5fc)|
-|2025/9/9 17:53:45|[](https://cofacts.tw/article/2y8jujsn15j69)|
-|2025/9/9 17:53:24|[](https://cofacts.tw/article/3iaxl14t9kvz9)|
-|2025/9/9 17:53:11|[](https://cofacts.tw/article/2az3tvo5zhj59)|
-|2025/9/9 17:52:52|[](https://cofacts.tw/article/10o7dxwulgun6)|
-|2025/9/9 17:52:14|[](https://cofacts.tw/article/2v3h9gzs22ex0)|
-|2025/9/9 17:50:52|[](https://cofacts.tw/article/1saae4ezjjf1i)|
+|2025/9/9 17:54:53|[1nhdrh8j43v7m](https://cofacts.tw/article/1nhdrh8j43v7m)|
+|2025/9/9 17:54:39|[1nnwnnkw1p64z](https://cofacts.tw/article/1nnwnnkw1p64z)|
+|2025/9/9 17:54:18|[3k21do6sqezkz](https://cofacts.tw/article/3k21do6sqezkz)|
+|2025/9/9 17:53:59|[a5la4yy4r5fc](https://cofacts.tw/article/a5la4yy4r5fc)|
+|2025/9/9 17:53:45|[2y8jujsn15j69](https://cofacts.tw/article/2y8jujsn15j69)|
+|2025/9/9 17:53:24|[3iaxl14t9kvz9](https://cofacts.tw/article/3iaxl14t9kvz9)|
+|2025/9/9 17:53:11|[2az3tvo5zhj59](https://cofacts.tw/article/2az3tvo5zhj59)|
+|2025/9/9 17:52:52|[10o7dxwulgun6](https://cofacts.tw/article/10o7dxwulgun6)|
+|2025/9/9 17:52:14|[2v3h9gzs22ex0](https://cofacts.tw/article/2v3h9gzs22ex0)|
+|2025/9/9 17:50:52|[1saae4ezjjf1i](https://cofacts.tw/article/1saae4ezjjf1i)|
 
 ## 判斷
 
